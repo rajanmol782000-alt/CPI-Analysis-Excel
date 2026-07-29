@@ -22,7 +22,9 @@ This project analyzes Consumer Price Index (CPI) data using Microsoft Excel to i
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+<img width="1280" height="720" alt="CPI_dashboard" src="https://github.com/user-attachments/assets/e69bf7cc-6bdf-43ad-b218-d82ab5402f8e" />
+
+
 
 ## Key Insights
 
